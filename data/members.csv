@@ -1,0 +1,6 @@
+TYPE,ID,NAME,EMAIL,ACTIVE_LOANS,EXTRA
+STUDENT,MEM-101,Alice Johnson,alice.johnson@university.edu,LN-5001,Computer Science
+STUDENT,MEM-102,Bob Martinez,bob.martinez@university.edu,,Software Engineering
+STUDENT,MEM-103,Clara Okafor,clara.okafor@university.edu,,Data Science
+STAFF,MEM-104,Dr. David Chen,david.chen@university.edu,LN-5002,Computer Science Dept
+STAFF,MEM-105,Prof. Elena Rostova,elena.rostova@university.edu,,Information Systems Dept
